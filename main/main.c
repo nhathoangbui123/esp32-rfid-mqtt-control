@@ -304,8 +304,8 @@ void app_main()
 	//Read NVS 
 	ReadNVS();
 	//wifi pre setup
-	Param.WN = "CODER HOUSE";
-	Param.WP = "REDACTED";
+	Param.WN = WIFI_SSID;
+	Param.WP = WIFI_PASSWORD;
 
 	ServoAttach(SERVO1, 400, 2600, LEDC_CHANNEL_0, LEDC_TIMER_0);
 	ServoAttach(SERVO2, 400, 2600, LEDC_CHANNEL_1, LEDC_TIMER_1);
