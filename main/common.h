@@ -6,7 +6,7 @@
 #include "esp_log.h"
 #include "driver/gpio.h"
 
-#define BROKER_URL "mqtt://nhathoang:a3898eade09f42659ddfb1dd2c438b0c@io.adafruit.com"
+#include "secrets.h"
 #define IO_TOPIC "nhathoang/feeds/test"
 
 #define LED1_TOPIC "nhathoang/feeds/led1"
